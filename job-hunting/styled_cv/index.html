@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shaikh Umar - Full Stack Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --primary: #0f172a;
+            --accent: #10b981;
+            --text-main: #1e293b;
+            --text-dim: #475569;
+            --sidebar-bg: #f8fafc;
+            --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #f1f5f9;
+            color: var(--text-main);
+            line-height: 1.35;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cv-container {
+            width: 800px;
+            height: 1120px;
+            background: white;
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .sidebar {
+            background-color: var(--sidebar-bg);
+            padding: 20px 15px;
+            border-right: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .profile-img-container {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid white;
+            box-shadow: var(--card-shadow);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.1;
+        }
+
+        .role {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+
+        .contact-item {
+            font-size: 0.7rem;
+            color: var(--text-dim);
+            margin-bottom: 5px;
+        }
+
+        .skill-group {
+            margin-bottom: 5px;
+        }
+
+        .skill-title {
+            font-weight: 800;
+            font-size: 0.65rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--accent);
+            margin-bottom: 5px;
+        }
+
+        .skill-list {
+            list-style: none;
+            font-size: 0.7rem;
+        }
+
+        .main-content {
+            padding: 20px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .section-header {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--primary);
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 2px;
+            margin-bottom: 8px;
+        }
+
+        .objective-text {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+        }
+
+        .project {
+            margin-bottom: 5px;
+            padding: 4px 8px;
+            border-left: 2px solid var(--accent);
+        }
+
+        .project-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .tech-stack {
+            font-size: 0.7rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .project-details {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            padding-left: 10px;
+        }
+
+        @media print {
+            body { background-color: white; }
+            .cv-container { box-shadow: none; width: 100%; height: auto; }
+            @page { margin: 0; size: A4; }
+        }
+    </style>
+</head>
+<body>
+<div class="cv-container">
+<aside class="sidebar">
+<div class="profile-img-container">
+<img alt="Shaikh Umar" class="profile-img" src="photo.jpeg"/>
+</div>
+<h1 class="name">Shaikh Umar</h1>
+<p class="role">Full Stack Developer</p>
+<div class="contact-item">
+<strong>Email</strong><br/>shaikhkumar7276@gmail.com
+            </div>
+<div class="contact-item">
+<strong>Phone</strong><br/>+91 9372796050
+            </div>
+<div class="contact-item">
+<strong>Status</strong><br/>India | Gulf | Remote
+            </div>
+<div class="skill-group">
+<h3 class="skill-title">Backend</h3>
+<ul class="skill-list">
+<li>Java (Spring Boot)</li>
+<li>Hibernate / JPA</li>
+<li>REST APIs / JWT</li>
+</ul>
+</div>
+<div class="skill-group">
+<h3 class="skill-title">Frontend</h3>
+<ul class="skill-list">
+<li>React.js (TypeScript)</li>
+<li>Zustand / Tailwind</li>
+<li>React Query / Shadcn</li>
+</ul>
+</div>
+<div class="skill-group">
+<h3 class="skill-title">Tools</h3>
+<ul class="skill-list">
+<li>AWS (EC2, S3)</li>
+<li>Docker / Git</li>
+<li>PostgreSQL / MySQL</li>
+</ul>
+</div>
+</aside>
+<main class="main-content">
+<section>
+<h2 class="section-header">Career Summary</h2>
+<p class="objective-text">Highly motivated Full Stack Developer with 1 year professional experience at Cloudsmaya Service. Expertise in building scalable web applications with Java, Spring Boot, and React. Specialize in Software Developer (Java/Spring).<strong style="color: var(--primary)"> Targeting: Software Developer (Java/Spring)</strong></p>
+</section>
+<section>
+<h2 class="section-header">Professional Experience</h2>
+<div class="project" style="border-left: none; padding-left: 0;">
+<div class="project-title">Full Stack Developer | Cloudsmaya Service</div>
+<div class="tech-stack">Jan 2026 – Present | Remote/Hybrid</div>
+<ul class="project-details">
+<li>Developing enterprise-scale Java Spring Boot backends and React frontends.</li>
+<li>Optimizing database performance and implementing secure JWT authentication.</li>
+</ul>
+</div>
+<div class="project" style="border-left: none; padding-left: 0; margin-top: 5px;">
+<div class="project-title">Intern Developer | Cloudsmaya Service</div>
+<div class="tech-stack">Jul 2025 – Dec 2025 | Mumbai, India</div>
+<ul class="project-details">
+<li>Contributed to UI/UX improvements and backend bug fixes for core product modules.</li>
+</ul>
+</div>
+</section>
+<section>
+<h2 class="section-header">Technical Projects</h2>
+
+<div class="project">
+<div class="project-title">Enterprise Visual Page Builder</div>
+<div class="tech-stack">React.js | Tailwind CSS | Nested Grid System</div>
+<ul class="project-details">
+<li>Developed a visual editor allowing users to build complex layouts via and drop widgets.</li>
+<li>Implemented recursive nested layouts (Row/Column) and a runtime dynamic property panel.</li>
+</ul>
+</div>
+
+<div class="project">
+<div class="project-title">Dynamic Server-Driven UI Platform</div>
+<div class="tech-stack">Spring Boot | React | Babel Parser</div>
+<ul class="project-details">
+<li>Built a system for runtime JSX compilation, enabling backend-controlled rendering.</li>
+<li>Enabled custom prop parsing and script execution for highly flexible component behavior.</li>
+</ul>
+</div>
+
+<div class="project">
+<div class="project-title">B.E School Management System</div>
+<div class="tech-stack">Spring Boot | React Query | Zustand</div>
+<ul class="project-details">
+<li>Engineered secure REST APIs and optimized global state management for a large-scale student platform.</li>
+</ul>
+</div>
+</section>
+<section style="margin-top: 5px;">
+<h2 class="section-header">Education</h2>
+<div style="display: flex; justify-content: space-between; font-size: 0.75rem;">
+<div><strong>B.E (B.Tech)</strong> | Mumbai University</div>
+<div><strong>8.0 CGPA</strong> | Class of 2025</div>
+</div>
+</section>
+</main>
+</div>
+</body>
+</html>
